@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security and sensitive reports
+    url: https://github.com/ForOppdrag/.github/blob/main/SECURITY.md
+    about: Do not disclose vulnerabilities or confidential information in public issues.
