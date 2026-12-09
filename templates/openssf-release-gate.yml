@@ -1,5 +1,5 @@
 # Copy into .github/workflows/openssf-release-gate.yml in the target repository.
-# Copy scripts/check_openssf.py from the shared standards repository into scripts/.
+# Copy scripts/check_openssf.py and scripts/test_check_openssf.py into scripts/.
 # Wire this job into the actual publication workflow before any deployment.
 name: OpenSSF delivery gate
 on:
@@ -13,7 +13,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_check_openssf.py'
       - run: python3 scripts/check_openssf.py
