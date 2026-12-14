@@ -7,6 +7,8 @@ Statut : proposition de contenu, pas de mise en production.
 
 ODAF, notre cadre de diagnostic Data & IA en cours de validation, structure l'analyse des processus, des données, des compétences et des risques pour identifier les projets utiles à votre organisation. Nous comparons les options technologiques et évaluons leurs coûts et leurs bénéfices potentiels avant de recommander une trajectoire.
 
+Notre démarche adaptative privilégie des entretiens ciblés et les investigations utiles à la décision, plutôt qu'un questionnaire exhaustif imposé à chaque entreprise.
+
 **Comprendre · Évaluer · Découvrir · Quantifier · Valider · Transformer**
 
 Restitution : état des lieux, cas d'usage priorisés, hypothèses économiques, risques et feuille de route. Les conclusions sont documentées; les gains estimés ne sont pas des gains garantis.
